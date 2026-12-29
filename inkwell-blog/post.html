@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — Inkwell</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">I</span>
+        <span class="brand-name">Inkwell</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#articles">Articles</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle Dark Mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container post-layout">
+    <a href="index.html" class="back-link">← Back to all articles</a>
+
+    <article id="post-article" class="post-article"></article>
+
+    <!-- Social Sharing -->
+    <section class="share-bar">
+      <span>Share this article</span>
+      <div class="share-buttons">
+        <button class="btn btn-outline" id="share-twitter">Twitter / X</button>
+        <button class="btn btn-outline" id="share-linkedin">LinkedIn</button>
+        <button class="btn btn-outline" id="share-copy">Copy Link</button>
+      </div>
+      <small id="copy-feedback" class="copy-feedback hidden">Link copied!</small>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="related-section">
+      <h2>Related Articles</h2>
+      <div id="related-grid" class="articles-grid related-grid"></div>
+    </section>
+
+    <!-- Comment Section -->
+    <section class="comments-section">
+      <h2>Comments (<span id="comment-count">0</span>)</h2>
+      <form id="comment-form" class="comment-form">
+        <input type="text" id="comment-author" placeholder="Your name" required maxlength="40" />
+        <textarea id="comment-text" rows="3" placeholder="Share your thoughts on this article..." required maxlength="400"></textarea>
+        <button type="submit" class="btn btn-primary">Post Comment</button>
+      </form>
+      <div id="comments-list" class="comments-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <small>© 2026 Inkwell Editorial. Built as a responsive internship showcase.</small>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="post.js"></script>
+</body>
+</html>

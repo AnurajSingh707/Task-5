@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inkwell — Modern Editorial Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">I</span>
+        <span class="brand-name">Inkwell</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#articles">Articles</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="search" id="search-input" placeholder="Search articles..." aria-label="Search articles" />
+        </div>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle Dark Mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Featured Section -->
+    <section id="featured" class="featured-section">
+      <div class="section-eyebrow">Featured Story</div>
+      <div id="featured-post" class="featured-card"></div>
+    </section>
+
+    <!-- Category & Tag Filters -->
+    <section id="articles" class="filter-bar">
+      <div class="category-pills" id="category-pills" role="tablist" aria-label="Filter by category"></div>
+      <div class="results-meta">
+        <span id="results-count">Showing articles</span>
+        <button id="clear-filters-btn" class="text-btn hidden">Clear filters</button>
+      </div>
+    </section>
+
+    <!-- Tag Cloud -->
+    <div class="tag-row" id="tag-row" aria-label="Filter by tag"></div>
+
+    <!-- Article Grid -->
+    <section class="articles-grid" id="articles-grid"></section>
+    <div id="empty-state" class="empty-state hidden">
+      <h3>No matching articles</h3>
+      <p>Try a different search term or reset your active filters.</p>
+    </div>
+
+    <!-- Load More / Pagination -->
+    <div class="load-more-wrap">
+      <button id="load-more-btn" class="btn btn-primary">Load More Articles</button>
+    </div>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="newsletter-card">
+      <div>
+        <h2>Get thoughtful stories in your inbox</h2>
+        <p>A weekly digest covering engineering, design systems, and career growth. Zero spam.</p>
+      </div>
+      <form id="newsletter-form" class="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="you@example.com" required />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p id="newsletter-msg" class="newsletter-msg hidden"></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">I</span>
+        <span>Inkwell</span>
+        <p>Clean, readable publishing built with vanilla HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="#featured">Featured</a>
+          <a href="#articles">All Articles</a>
+        </div>
+        <div>
+          <h4>Topics</h4>
+          <a href="#articles" data-footer-cat="Engineering">Engineering</a>
+          <a href="#articles" data-footer-cat="Design">Design</a>
+          <a href="#articles" data-footer-cat="Career">Career</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© 2026 Inkwell Editorial. Built as a responsive internship showcase.</small>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
